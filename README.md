@@ -1,15 +1,15 @@
-# pGallery
+# 🖼️ pGallery
 
 pGallery is a small PHP image gallery that displays files from `image_folder/` and supports uploading multiple images through AJAX and deleting gallery items.
 
-## Features
+## ✨ Features
 
-- Upload multiple image files in one request
-- View the images stored in the gallery folder
-- Delete an image from the gallery
-- Responsive interface built with Materialize CSS
+- 📤 Upload multiple image files in one request
+- 🖼️ Browse images stored in the gallery folder
+- 🗑️ Delete an image from the gallery
+- 📱 Responsive interface built with Materialize CSS
 
-## Technology
+## 🧰 Technology
 
 - PHP
 - HTML, CSS, and JavaScript
@@ -19,7 +19,7 @@ pGallery is a small PHP image gallery that displays files from `image_folder/` a
 
 The current implementation stores images directly in `image_folder/`; it does not use a database.
 
-## Run locally
+## 🚀 Run locally
 
 1. Install PHP with a compatible web server.
 2. Ensure the web server can write to `image_folder/`.
@@ -33,7 +33,7 @@ The current implementation stores images directly in `image_folder/`; it does no
 
 Frontend libraries are included under `node_modules/`.
 
-## Project structure
+## 📂 Project structure
 
 | Path | Purpose |
 | --- | --- |
@@ -43,7 +43,7 @@ Frontend libraries are included under `node_modules/`.
 | `process/controller.php` | Gallery listing and delete handler |
 | `image_folder/` | Stored gallery images |
 
-## Privacy and safe use
+## 🔒 Privacy and safe use
 
 - This repository is public, and images committed under `image_folder/` can be viewed or downloaded by anyone. Review the existing files and ensure they are approved for public access; remove personal or confidential images if they should not be public.
 - Do not upload images containing private individuals, identification documents, confidential work, or other sensitive information unless you have authorization.
